@@ -6,9 +6,8 @@
 
 ### 方法1：如果网址打不开，请多尝试几个
 
-### http://www.376629.com/
-### http://www.373629.com/
-### http://www.261969.com/
+### http://www.av5516.com/
+### http://www.av5517.com/
 
 
 ### 方法2：邮件回复
