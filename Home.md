@@ -6,7 +6,6 @@
 
 ### 方法1：如果网址打不开，请多尝试几个
 
-### http://www.aibiav6.com/
 ### http://www.aibiav5.com/
 
 
